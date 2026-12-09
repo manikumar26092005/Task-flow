@@ -127,5 +127,7 @@ This project demonstrates a complete full-stack Python web application using Dja
 K. Ravi Teja (24AK5A0428)
 P. Mani Kumar (24AK5A0417)
 G. P. Ravi Teja (24AK5A0427)
- 
 
+## Portfolio context
+
+This collaborative Django project is featured in [Paidipati Manikumar's engineering portfolio](https://github.com/manikumar26092005/Project). It demonstrates task management, relational models and authentication. See [the alternative UI version](https://github.com/manikumar26092005/taskflow_django) for a related project.
